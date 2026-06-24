@@ -18,11 +18,13 @@ let gencompchoice = () => {
 
 
 
-let playgame = (userchoice) => {
+let playgame = (userchoice) => { 
     let compchoice = gencompchoice();
 
     if (userchoice === compchoice) {
         msg.innerText = "Game is Draw"
+        msg.style.color = "white";
+
 
     } else {
         console.log(userchoice);
@@ -52,14 +54,13 @@ let winmsg = (userwins, userchoice, compchoice) => {
         userscore++;
         userscorepara.innerText = userscore;
         msg.innerText = `You Win ${userchoice} beats ${compchoice}`
-        msg.style.backgroundColor = "green";
+        msg.style.color = "green";
 
     } else {
         compscore++;
         compscorepara.innerText = compscore;
         msg.innerText = `You loose ${compchoice} beats ${userchoice}`
-        msg.style.backgroundColor = "red";
-
+        msg.style.color = "red";
     }
 }
 
