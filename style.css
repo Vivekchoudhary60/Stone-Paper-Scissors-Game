@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+
+}
+
+.heading {
+    height: 5rem;
+    text-align: center;
+    line-height: 4rem;
+    color: white;
+    background-color: #2F2FE4;
+
+
+}
+
+.imgcont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+    gap: 50px;
+}
+
+.img:hover {
+    cursor: pointer;
+    border: 5px solid black;
+    transform: scale(1.09);
+}
+
+.img-div {
+    width: 200px;
+    height: 200px;
+}
+
+.img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+
+}
+
+.scores {
+    margin-top: 4rem;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: 100px;
+
+}
+
+.you-score-num,
+.comp-score-num {
+    font-size: 60px;
+    text-align: center;
+    color: #2F2FE4;
+
+}
+
+ 
+
+.win-msg {
+    text-align: center;
+    background-color: #2F2FE4;
+    display: inline;
+    padding: 20px 30px;
+    border-radius: 24px;
+    font-size: 30px;
+    color: white;
+
+}
+
+.msgbox {
+    margin-top: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
